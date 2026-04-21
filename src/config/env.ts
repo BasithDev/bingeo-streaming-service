@@ -1,7 +1,3 @@
-/**
- * Environment Configuration
- * Centralized environment variable access
- */
 
 function getEnv(key: string, defaultValue?: string): string {
   const value = process.env[key] ?? defaultValue;
